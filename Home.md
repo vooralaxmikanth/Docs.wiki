@@ -9,14 +9,26 @@ Welcome to the Docs wiki!
 
 
 [Header](# Header)
+
 [Header](# Header)
+
 [Header](# Header)
+
 [Header](# Header)
+
 [Header](# Header)
+
 [Header](# Header)
+
 [Header](# Header)
+
 [Header](# Header)
+
 [Header](# Header)
+
+
+
+
 
 
 
@@ -28,5 +40,22 @@ Welcome to the Docs wiki!
 # Header
 
 * This is Header section details.
-* This is Header section details.* This is Header section details.
+
 * This is Header section details.
+
+* This is Header section details.
+
+* This is Header section details.
+
+
+
+
+# Footer
+
+This is Footer Section.
+
+This is Footer Section.
+This is Footer Section.
+This is Footer Section.
+This is Footer Section.
+This is Footer Section.
